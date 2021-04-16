@@ -1,5 +1,3 @@
-# Supported SDF keys
-
 SDFEater supports the following keys for `turtle`, `ntriples`, `rdfxml`, `rdfthrift`, `jsonldhtml`, `jsonld`, `rdfa`, and `microdata` output formats:
 
 * `ChEBI ID`, `DATABASE_ID`, and `DRUGBANK_ID`,
