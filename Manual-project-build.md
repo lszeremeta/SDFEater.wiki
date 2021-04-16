@@ -1,4 +1,4 @@
-# Build SDFEater JARs from sources
+## Build SDFEater JARs from sources
 
 You need Java with Maven installed.
 
@@ -19,7 +19,7 @@ mvn clean package
 
 Built JAR files can be found in the _target_ directory.
 
-# Local Docker build
+## Local Docker build
 
 You need [Docker](https://docs.docker.com/engine/install/) installed.
 
