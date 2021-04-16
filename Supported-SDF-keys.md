@@ -1,6 +1,8 @@
 # Supported SDF keys
-SDFEater supports the following keys:
 
+SDFEater supports the following keys for `turtle`, `ntriples`, `rdfxml`, `rdfthrift`, `jsonldhtml`, `jsonld`, `rdfa`, and `microdata` output formats:
+
+* `ChEBI ID`, `DATABASE_ID`, and `DRUGBANK_ID`,
 * `SMILES`,
 * `Formulae` and `FORMULA`, 
 * `Definition`, 
@@ -10,10 +12,11 @@ SDFEater supports the following keys:
 * `IUPAC Names` and `JCHEM_IUPAC`, 
 * `CAS Registry Numbers` and `CAS_NUMBER`,
 * `Synonyms` and `SYNONYMS`, 
-* `COMMON_NAME` and `GENERIC_NAME`.
+* `ChEBI Name`, `COMMON_NAME`, and `GENERIC_NAME`.
 
 ## Supported MolecularEntitly properties
 
+* url,
 * smiles,
 * molecularFormula,
 * description,
